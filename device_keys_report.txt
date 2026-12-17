@@ -1,0 +1,762 @@
+======================================================================
+服务器 86.38.247.228 采集回传 设备 KEY / 指纹 完整清单
+扫描: loot/ 下 233743 个 .bin/.parsed.json
+======================================================================
+
+【汇总】
+  唯一设备(按设备key组合去重): 243
+  设备key字段出现频次:
+    deviceUUID             230 台
+    deviceUDID             180 台
+    deviceECID             203 台
+    deviceSerial           215 台
+    devicePt               219 台
+    deviceBv               181 台
+    deviceOv               180 台
+
+======================================================================
+一、设备 KEY 清单 (每台设备一行)
+======================================================================
+[001] UDID=00008120-001C14C13E32601E  UUID=98820C43-A0E4-5505-9661-812CC52DBD2F  SERIAL=GD9W104X5H  ECID=7904119552630814
+     机型=iPhone15,4  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=29522  样例=/www/wwwroot/i.kkfc123.cc/loot/182.9.226.180/ext_stats_1796826702144.bin
+
+[002] UDID=00008101-0019048111E0001E  UUID=C3481D27-E6B5-506D-B933-0574A5405C18  SERIAL=G0QDK44Y0D52  ECID=7041826814951454
+     机型=iPhone13,4  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=24414  样例=/www/wwwroot/i.kkfc123.cc/loot/105.103.101.53/ext_stats_1797446390203.bin.parsed.json
+
+[003] UDID=00008120-001129C026EBC01E  UUID=8A00FE4C-BE75-524B-B816-C36AB367CC83  SERIAL=GR2QM2P171  ECID=4830979867525150
+     机型=iPhone15,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=12926  样例=/www/wwwroot/i.kkfc123.cc/loot/106.216.196.191/ext_stats_1797456538594.bin.parsed.json
+
+[004] UDID=00008130-0006615A0189001C  UUID=B92FBCF0-4316-5B2F-B16D-82D6CF3DE009  SERIAL=GX6MQCX62N  ECID=1795889060970524
+     机型=iPhone16,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=12760  样例=/www/wwwroot/i.kkfc123.cc/loot/37.124.4.16/ext_stats_1797175068107.bin.parsed.json
+
+[005] UDID=00008140-0008483E1A53801C  UUID=F271984C-CD88-584B-AD84-9F07E46BBF25  SERIAL=CFJH6MRYCY  ECID=2331231380537372
+     机型=iPhone17,3  iOS=18.6.1  Build=22G90  IMEI=-  IDFA=-
+     采集次数=11066  样例=/www/wwwroot/i.kkfc123.cc/loot/51.235.69.46/ext_stats_1796947567139.bin
+
+[006] UDID=00008110-001428463CC0E01E  UUID=D2F04F5B-CF68-5800-A741-1D7E454D5B38  SERIAL=FX26X77QRJ  ECID=5673781666308126
+     机型=iPhone14,5  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=6852  样例=/www/wwwroot/i.kkfc123.cc/loot/37.43.252.3/ext_stats_1797164757827.bin.parsed.json
+
+[007] UDID=00008110-00190511360A201E  UUID=E5268E97-2EC2-5F8F-ADE6-31B14C2B7BC3  SERIAL=NH6M7R2119  ECID=7042445896982558
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=4160  样例=/www/wwwroot/i.kkfc123.cc/loot/91.107.247.87/ext_stats_1797439213601.bin.parsed.json
+
+[008] UDID=00008101-001A78440228001E  UUID=74D5956F-8FA2-52A7-AA74-CA5D771D49F0  SERIAL=G6TDP1WW0D5L  ECID=7450582883762206
+     机型=iPhone13,4  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=3188  样例=/www/wwwroot/i.kkfc123.cc/loot/39.46.85.30/ext_stats_1797449746729.bin
+
+[009] UDID=00008120-000C54D61AA1A01E  UUID=C8844611-8439-588D-B521-FE62C4E63A55  SERIAL=H69RX1V6VJ  ECID=3470978267062302
+     机型=iPhone15,4  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=3086  样例=/www/wwwroot/i.kkfc123.cc/loot/114.10.135.4/ext_stats_1794308270768.bin.parsed.json
+
+[010] UDID=00008140-00084511147B001C  UUID=D6605896-097C-561D-9CD0-BC8BB5EE3294  SERIAL=HK0WK7N9TG  ECID=2327739474051100
+     机型=iPhone17,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=2522  样例=/www/wwwroot/i.kkfc123.cc/loot/182.239.115.29/ext_stats_1796660377252.bin
+
+[011] UDID=00008110-001445A83661801E  UUID=6BE2CF9A-3AB3-5FCC-87E3-A81106B80707  SERIAL=RLVL2GW46R  ECID=5706088303394846
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=2378  样例=/www/wwwroot/i.kkfc123.cc/loot/105.108.93.76/ext_stats_1797435750960.bin.parsed.json
+
+[012] UDID=00008120-00043D4C3404201E  UUID=7FD3FF7A-0922-5848-8DA7-C4446E5C7EE6  SERIAL=LF4372MWPJ  ECID=1193297406337054
+     机型=iPhone15,3  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=2362  样例=/www/wwwroot/i.kkfc123.cc/loot/130.193.194.226/ext_stats_1797435897660.bin.parsed.json
+
+[013] UDID=00008130-0001399E02F2001C  UUID=6A46703F-5332-5BC5-A200-DBCD54FDDD92  SERIAL=C6TLPJ79VH  ECID=344825793740828
+     机型=iPhone16,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=1724  样例=/www/wwwroot/i.kkfc123.cc/loot/102.176.32.234/ext_stats_1797441188427.bin.parsed.json
+
+[014] UDID=00008110-001154AA1133801E  UUID=0E64AB03-EE37-56BF-82AF-9AEFD2013C94  SERIAL=HKY99N1FYV  ECID=4878164013842462
+     机型=iPhone14,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=1684  样例=/www/wwwroot/i.kkfc123.cc/loot/66.93.59.82/ext_stats_1797439858633.bin.parsed.json
+
+[015] UDID=00008120-000221CC1E33401E  UUID=F2B8F82D-5037-5CB7-80D6-CF014005D767  SERIAL=LT922CFWJ6  ECID=600110517141534
+     机型=iPhone15,2  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=1684  样例=/www/wwwroot/i.kkfc123.cc/loot/139.28.30.82/ext_stats_1797437101605.bin
+
+[016] UDID=00008140-000678990A03801C  UUID=020CCCB9-D3C1-5845-9D4C-61F818FDE3DC  SERIAL=FQX71MWYJ2  ECID=1821448553594908
+     机型=iPhone17,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=1342  样例=/www/wwwroot/i.kkfc123.cc/loot/152.56.137.121/ext_stats_1797437653694.bin
+
+[017] UDID=00008120-000A430A1EF0201E  UUID=9E71FA02-4EC0-56B9-AE63-E41E6B4958D3  SERIAL=M6Y9DGHKC4  ECID=2888460514893854
+     机型=iPhone15,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=1194  样例=/www/wwwroot/i.kkfc123.cc/loot/182.6.2.163/ext_stats_1794368377062.bin
+
+[018] UDID=00008030-001C4C5C3CA0402E  UUID=2F73AFDA-5C1A-56A5-9B9E-ECFF771A1BF2  SERIAL=F4GD88Y9N736  ECID=7965258385735726
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=726  样例=/www/wwwroot/i.kkfc123.cc/loot/190.60.61.202/ext_stats_1796633057149.bin.parsed.json
+
+[019] UDID=00008130-001E183A26A2001C  UUID=5012F821-029E-57A7-A01F-345EE9DEE65C  SERIAL=JQG2K3X21K  ECID=8470887336640540
+     机型=iPhone16,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=668  样例=/www/wwwroot/i.kkfc123.cc/loot/188.54.55.2/ext_stats_1796943476971.bin.parsed.json
+
+[020] UDID=00008130-001A65E80A30001C  UUID=94AEE084-8E59-585A-9433-F2235ABFDD88  SERIAL=GGYGDJXVG9  ECID=7430396672213020
+     机型=iPhone16,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=664  样例=/www/wwwroot/i.kkfc123.cc/loot/50.60.15.74/ext_stats_1797165290876.bin.parsed.json
+
+[021] UDID=00008101-001A145A0C08001E  UUID=7654722E-3E3D-5E80-9C7B-5AE63504E844  SERIAL=G6TDFEQR0D95  ECID=7340726375940126
+     机型=iPhone13,3  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=648  样例=/www/wwwroot/i.kkfc123.cc/loot/37.125.153.58/ext_stats_1796955396437.bin.parsed.json
+
+[022] UDID=00008101-000571D61422001E  UUID=F8CD47B6-E89E-5789-9C4A-7E304A7F333B  SERIAL=F2LFFJ4A0D55  ECID=1532539158265886
+     机型=iPhone13,4  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=580  样例=/www/wwwroot/i.kkfc123.cc/loot/151.255.76.7/ext_stats_1797320444123.bin.parsed.json
+
+[023] UDID=00008120-0002423C3C68201E  UUID=204EE3E4-93E9-5790-9EAC-53CFE37B4EAA  SERIAL=LVT2Y4DM79  ECID=635776432349214
+     机型=iPhone15,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=534  样例=/www/wwwroot/i.kkfc123.cc/loot/5.163.73.27/ext_stats_1797163907657.bin
+
+[024] UDID=00008110-0005798114D3601E  UUID=17E78AEC-91A9-5AEF-A4C1-DC7B58C8BE65  SERIAL=CR4CTP93JQ  ECID=1540970190692382
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=482  样例=/www/wwwroot/i.kkfc123.cc/loot/66.118.147.156/ext_stats_1797490888463.bin
+
+[025] UDID=00008101-001E6C810E40001E  UUID=A6CD65B7-24FD-5224-B19E-02FBC92A5C6A  SERIAL=DNPDJ1JN0D83  ECID=8563550846976030
+     机型=iPhone13,3  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=478  样例=/www/wwwroot/i.kkfc123.cc/loot/41.243.37.218/ext_stats_1797437510850.bin.parsed.json
+
+[026] UDID=00008110-000C2CD62251A01E  UUID=28DA8376-7F23-503B-A6CC-5EA3CE00554D  SERIAL=QT2CG4N2RJ  ECID=3426997930926110
+     机型=iPhone14,7  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=442  样例=/www/wwwroot/i.kkfc123.cc/loot/166.87.5.78/ext_stats_1797164646835.bin
+
+[027] UDID=00008101-000A44E40C47001E  UUID=76BA744D-CB48-5CEE-ACF1-700184678B33  SERIAL=H51MD1HG0F0Y  ECID=2890496016318494
+     机型=iPhone13,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=430  样例=/www/wwwroot/i.kkfc123.cc/loot/176.225.69.229/ext_stats_1797320231456.bin
+
+[028] UDID=00008120-000245800242201E  UUID=00A51947-79CC-54A6-AC48-D2D5C3C7C0FE  SERIAL=JM6N2GCJXJ  ECID=639366049439774
+     机型=iPhone15,2  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=426  样例=/www/wwwroot/i.kkfc123.cc/loot/188.52.137.205/ext_stats_1796915827706.bin.parsed.json
+
+[029] UDID=00008120-0009394E3631A01E  UUID=69B62594-299B-5D16-8479-2267BECAAED5  SERIAL=H2RY9RL2H6  ECID=2596282869850142
+     机型=iPhone15,4  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=412  样例=/www/wwwroot/i.kkfc123.cc/loot/159.0.197.250/ext_stats_1797503320355.bin.parsed.json
+
+[030] UDID=00008030-0014058101A0202E  UUID=E54C9605-60C8-56B9-AA92-B1C4087A558D  SERIAL=DX3JNRSJN73F  ECID=5635551170404398
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=408  样例=/www/wwwroot/i.kkfc123.cc/loot/51.36.220.61/ext_stats_1797422101600.bin.parsed.json
+
+[031] UDID=00008140-001E1DEA2013C01C  UUID=0286A5E9-F5BF-56DD-98B0-BEA92A045251  SERIAL=K4319NJ2YQ  ECID=8477140699037724
+     机型=iPhone17,1  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=404  样例=/www/wwwroot/i.kkfc123.cc/loot/223.235.97.149/ext_stats_1797438467014.bin
+
+[032] UDID=00008110-00060D823C01801E  UUID=6854347E-C74B-51F0-97F7-0A7A83A6762B  SERIAL=F4KWHG32QK  ECID=1703702863904798
+     机型=iPhone14,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=402  样例=/www/wwwroot/i.kkfc123.cc/loot/193.43.140.9/ext_stats_1797456329569.bin.parsed.json
+
+[033] UDID=00008110-001409EC2E51401E  UUID=81FBE6D3-E3BD-5430-8192-CAE474A9E73A  SERIAL=RVFYJJW5T7  ECID=5640409528221726
+     机型=iPhone14,8  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=384  样例=/www/wwwroot/i.kkfc123.cc/loot/37.125.226.239/ext_stats_1797166221209.bin.parsed.json
+
+[034] UDID=00008120-001E31C8142A601E  UUID=9D47C64D-DCCF-5D12-B99C-4C72699E3AF3  SERIAL=G3Y97RD0XX  ECID=8498984702861342
+     机型=iPhone15,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=376  样例=/www/wwwroot/i.kkfc123.cc/loot/106.76.176.68/ext_stats_1797439734760.bin
+
+[035] UDID=00008110-001474C92E06801E  UUID=54A86D5F-0424-5D9B-BC61-81118FB12F07  SERIAL=KL9Q99T44W  ECID=5757906943639582
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=366  样例=/www/wwwroot/i.kkfc123.cc/loot/203.160.86.148/ext_stats_1796156461374.bin
+
+[036] UDID=00008120-000C7131146B601E  UUID=466CB75E-DCD6-5EF3-B623-32CE98927383  SERIAL=JQ7475Q4CG  ECID=3502155330445342
+     机型=iPhone15,4  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=346  样例=/www/wwwroot/i.kkfc123.cc/loot/37.111.210.145/ext_stats_1797438330887.bin
+
+[037] UDID=00008110-0004342634F8401E  UUID=D94FD855-70D1-5B20-8A2B-51FEFCBFCEEC  SERIAL=YKF26YHQ9K  ECID=1183238608928798
+     机型=iPhone14,5  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=324  样例=/www/wwwroot/i.kkfc123.cc/loot/114.10.104.30/ext_stats_1794132572854.bin
+
+[038] UDID=00008110-000834401A13601E  UUID=E3296573-98E6-579C-B62C-95461AD4D4D7  SERIAL=FX6D75X9X0  ECID=2309249733713950
+     机型=iPhone14,5  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=324  样例=/www/wwwroot/i.kkfc123.cc/loot/160.25.119.87/ext_stats_1796848007727.bin.parsed.json
+
+[039] UDID=00008130-001E0C5C0E32001C  UUID=57735992-EE2A-58D3-B5D7-FDF4E719B081  SERIAL=L4Y64PHQ0M  ECID=8457838816002076
+     机型=iPhone16,2  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=320  样例=/www/wwwroot/i.kkfc123.cc/loot/37.16.51.195/ext_stats_1796952158716.bin
+
+[040] UDID=00008130-000428C01181001C  UUID=06A27DF5-81A7-58FC-8EC6-59A6419C901E  SERIAL=D75777QC4R  ECID=1170705299341340
+     机型=iPhone16,2  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=310  样例=/www/wwwroot/i.kkfc123.cc/loot/5.246.3.196/ext_stats_1797164937168.bin
+
+[041] UDID=00008130-000E1939023A001C  UUID=48DF0633-F81A-5B43-B81B-2BC60D632DDC  SERIAL=G67G46VJKT  ECID=3968382315135004
+     机型=iPhone16,1  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=290  样例=/www/wwwroot/i.kkfc123.cc/loot/77.232.122.44/ext_stats_1797163624808.bin.parsed.json
+
+[042] UDID=00008030-001D64AC3CD2202E  UUID=1C109103-64BE-589B-8CFF-B1AF04B2F7D4  SERIAL=DX3LG13YN736  ECID=8273465242165294
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=284  样例=/www/wwwroot/i.kkfc123.cc/loot/114.4.78.151/ext_stats_1794572715730.bin.parsed.json
+
+[043] UDID=00008140-001048E221FA801C  UUID=D2316613-ACFC-53C7-860B-82CFC5DAAD23  SERIAL=J7RVDT4VHC  ECID=4583735697244188
+     机型=iPhone17,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=264  样例=/www/wwwroot/i.kkfc123.cc/loot/51.235.122.200/ext_stats_1797184392416.bin.parsed.json
+
+[044] UDID=00008110-001819001190201E  UUID=E8C18806-C604-50F1-AF05-3C1AD660410C  SERIAL=CT90D7HJHJ  ECID=6782887526408222
+     机型=iPhone14,5  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=254  样例=/www/wwwroot/i.kkfc123.cc/loot/36.68.203.193/ext_stats_1797137773849.bin.parsed.json
+
+[045] UDID=00008140-001139020E41801C  UUID=6C1E4026-CDA3-51B4-A121-0B95AD18DEEB  SERIAL=F2GR4QWMFW  ECID=4847755595972636
+     机型=iPhone17,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=244  样例=/www/wwwroot/i.kkfc123.cc/loot/155.138.118.35/ext_stats_1797169259794.bin
+
+[046] UDID=00008130-000E09E90AF3803A  UUID=2E55054D-D786-50F9-BE71-59CC379B6843  SERIAL=M3QF4K6HXG  ECID=3951546189709370
+     机型=iPhone16,1  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=226  样例=/www/wwwroot/i.kkfc123.cc/loot/128.234.107.113/ext_stats_1796955213083.bin
+
+[047] UDID=00008030-000A318234C1802E  UUID=4635DD4D-7BB3-5D14-BDEF-373B87DEA84B  SERIAL=G0NC32GYN739  ECID=2869185067712558
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=226  样例=/www/wwwroot/i.kkfc123.cc/loot/178.86.230.172/ext_stats_1796942929155.bin
+
+[048] UDID=00008101-0002349E0268001E  UUID=5DFED58B-A88D-553A-9BB5-314E235E4450  SERIAL=FFWDNGD20GPW  ECID=620803203268638
+     机型=iPhone13,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=198  样例=/www/wwwroot/i.kkfc123.cc/loot/136.176.66.54/ext_stats_1797435563588.bin
+
+[049] UDID=00008101-000D250C3A29001E  UUID=DE079812-0F6F-5A59-AA21-089239CB2DF9  SERIAL=DNPFG3F30D8H  ECID=3699909142839326
+     机型=iPhone13,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=178  样例=/www/wwwroot/i.kkfc123.cc/loot/192.7.115.10/ext_stats_1796944030729.bin.parsed.json
+
+[050] UDID=00008140-001C6CA00A51801C  UUID=0D8AA609-BB63-593B-9AB4-70FB2C8B9202  SERIAL=KXLRYPKJ6F  ECID=8000733971578908
+     机型=iPhone17,4  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=174  样例=/www/wwwroot/i.kkfc123.cc/loot/2.90.96.237/ext_stats_1797164448451.bin.parsed.json
+
+[051] UDID=00008030-001144AE0C33402E  UUID=11C51D62-2007-59C1-9755-C2E3DC5A58A3  SERIAL=DX3FN90SN739  ECID=4860588923764782
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=170  样例=/www/wwwroot/i.kkfc123.cc/loot/185.106.31.85/ext_stats_1797437088172.bin.parsed.json
+
+[052] UDID=00008140-00104C5E0147001C  UUID=5AB9DA52-941F-5BDF-A95F-C3F19DF00B49  SERIAL=GQNWY6X295  ECID=4587566259437596
+     机型=iPhone17,3  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=168  样例=/www/wwwroot/i.kkfc123.cc/loot/176.225.10.180/ext_stats_1797165130295.bin.parsed.json
+
+[053] UDID=00008030-0018044C1405802E  UUID=A46AC64E-03A4-5D1D-A7C2-8B151AD594D0  SERIAL=FFMCK1A1PLJN  ECID=6760124240986158
+     机型=iPhone12,8  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=164  样例=/www/wwwroot/i.kkfc123.cc/loot/182.239.88.242/ext_stats_1794151698038.bin
+
+[054] UDID=00008030-00090C683461802E  UUID=84ED7548-4D3C-53C2-8FA9-B49F316513FF  SERIAL=C7CCDNELN72L  ECID=2546916485333038
+     机型=iPhone12,1  iOS=18.6.1  Build=22G90  IMEI=-  IDFA=-
+     采集次数=158  样例=/www/wwwroot/i.kkfc123.cc/loot/197.157.209.24/ext_stats_1797438459290.bin
+
+[055] UDID=00008140-001159803A61801C  UUID=C96BAEF8-DF61-5020-85CA-5AD10AA6B294  SERIAL=F24J76LXN1  ECID=4883481874235420
+     机型=iPhone17,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=150  样例=/www/wwwroot/i.kkfc123.cc/loot/23.251.49.7/ext_stats_1797440341347.bin
+
+[056] UDID=00008110-001654EE21BB601E  UUID=9EF9635A-60CA-577E-A8D2-CC4204C2C292  SERIAL=KR7MQ2GR2J  ECID=6285831232512030
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=148  样例=/www/wwwroot/i.kkfc123.cc/loot/114.10.18.132/ext_stats_1794126285698.bin.parsed.json
+
+[057] UDID=00008130-001165AC21EA001C  UUID=80B047C7-0D4C-53EA-AAA2-5F17D00BBB58  SERIAL=HJQP3V4V7V  ECID=4896864581845020
+     机型=iPhone16,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=140  样例=/www/wwwroot/i.kkfc123.cc/loot/142.247.221.244/ext_stats_1797163023004.bin
+
+[058] UDID=00008030-001855100147802E  UUID=1F14FDAB-16F9-5E4F-B9A5-27E4A920F759  SERIAL=DX3D660VN73K  ECID=6848926670356526
+     机型=iPhone12,1  iOS=18.6  Build=22G86  IMEI=-  IDFA=-
+     采集次数=132  样例=/www/wwwroot/i.kkfc123.cc/loot/37.125.125.156/ext_stats_1797164995733.bin.parsed.json
+
+[059] UDID=00008110-001270640153A01E  UUID=93FCA990-CC16-5527-A35C-5D0C2DFA9B17  SERIAL=MW7HWWFNH2  ECID=5190124402090014
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=130  样例=/www/wwwroot/i.kkfc123.cc/loot/140.213.30.56/ext_stats_1797318325591.bin.parsed.json
+
+[060] UDID=00008130-001E39E20E62001C  UUID=D60A44BA-3419-576B-B1B6-7464520F3A3F  SERIAL=CF4QGGH4Y4  ECID=8507892368015388
+     机型=iPhone16,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=124  样例=/www/wwwroot/i.kkfc123.cc/loot/151.255.32.217/ext_stats_1796954109694.bin.parsed.json
+
+[061] UDID=00008120-00040CE60C7BC01E  UUID=64D26B11-A443-52F3-8256-329AAC5600D7  SERIAL=MJ296PW4VC  ECID=1140082098290718
+     机型=iPhone15,3  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=114  样例=/www/wwwroot/i.kkfc123.cc/loot/188.51.131.154/ext_stats_1797163907341.bin.parsed.json
+
+[062] UDID=00008030-001209E62188C02E  UUID=725F0593-EBBF-5E38-84A0-0D58D1FFC9F3  SERIAL=FFWHQ2DGN72K  ECID=5077433590530094
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=112  样例=/www/wwwroot/i.kkfc123.cc/loot/114.5.244.125/ext_stats_1797032397742.bin
+
+[063] UDID=00008110-001269EC14D9401E  UUID=F393C29D-0C61-5B05-AFF0-43340AD0E755  SERIAL=J2RH3G41XJ  ECID=5183012263772190
+     机型=iPhone14,7  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=108  样例=/www/wwwroot/i.kkfc123.cc/loot/176.45.91.59/ext_stats_1797032420358.bin
+
+[064] UDID=00008101-001A151E3EA3003A  UUID=773D3BE2-DB8E-5EF4-BA74-0EFA918A697D  SERIAL=FFXGN1YV0F0Q  ECID=7341569038549050
+     机型=iPhone13,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=102  样例=/www/wwwroot/i.kkfc123.cc/loot/105.168.140.211/ext_stats_1797438122851.bin
+
+[065] UDID=00008120-000E794602E00032  UUID=B45042CA-19DC-54A3-A995-9941EFC02C2E  SERIAL=M2QDT9R599  ECID=4073991276855346
+     机型=iPhone15,4  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=100  样例=/www/wwwroot/i.kkfc123.cc/loot/101.2.186.47/ext_stats_1797439476227.bin.parsed.json
+
+[066] UDID=00008101-001439423001401E  UUID=5F9F6721-61F6-5FBD-A15D-EA0DAA42D9C4  SERIAL=DNPDMPLY0DYP  ECID=5692455970226206
+     机型=iPhone13,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=92  样例=/www/wwwroot/i.kkfc123.cc/loot/39.194.1.179/ext_stats_1794485927269.bin
+
+[067] UDID=00008120-000C7D0E1AE00032  UUID=C31DA0B8-9964-5F66-AA9C-6E8BE9777255  SERIAL=HF94NK6M6L  ECID=3515199254429746
+     机型=iPhone15,4  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=90  样例=/www/wwwroot/i.kkfc123.cc/loot/114.10.135.25/ext_stats_1794175418251.bin.parsed.json
+
+[068] UDID=00008140-0002752A3C92801C  UUID=2A47D1C8-E3FC-5722-9E86-49FDDBBDD8CA  SERIAL=M2L2DF71CV  ECID=691774218731548
+     机型=iPhone17,2  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=86  样例=/www/wwwroot/i.kkfc123.cc/loot/151.255.37.76/ext_stats_1796943445143.bin.parsed.json
+
+[069] UDID=00008101-0004513E1E28001E  UUID=9D349072-93AE-5D75-AFD1-8A090DC19EF8  SERIAL=G0NDR0X70D52  ECID=1215227142602782
+     机型=iPhone13,4  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=84  样例=/www/wwwroot/i.kkfc123.cc/loot/51.252.187.36/ext_stats_1797164773213.bin
+
+[070] UDID=i1131  UUID=i1131  SERIAL=i1131  ECID=-
+     机型=iPhone  iOS=18.6  Build=18.6  IMEI=-  IDFA=-
+     采集次数=82  样例=/www/wwwroot/i.kkfc123.cc/loot/45.8.173.221/ext_stats_1795787036844.bin
+
+[071] UDID=00008130-000429E93652001C  UUID=12DDE4BD-E34A-5CBD-BDC3-8579CF6D0BB3  SERIAL=K4X0QGV2HN  ECID=1171981522305052
+     机型=iPhone16,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=80  样例=/www/wwwroot/i.kkfc123.cc/loot/82.167.234.149/ext_stats_1797032351140.bin
+
+[072] UDID=00008101-000425603E2BA01E  UUID=44E6D75F-B475-5421-91C0-5A3523238D44  SERIAL=FFWMV2GS0F0X  ECID=1166995196977182
+     机型=iPhone13,2  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=78  样例=/www/wwwroot/i.kkfc123.cc/loot/112.215.64.148/ext_stats_1797176035145.bin.parsed.json
+
+[073] UDID=00008030-00066DD03CB9802E  UUID=970631E3-55D3-5DF0-8B60-5924A7FA3BF9  SERIAL=C6KCFHA0N72N  ECID=1809590999679022
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=72  样例=/www/wwwroot/i.kkfc123.cc/loot/114.10.129.98/ext_stats_1794307776120.bin.parsed.json
+
+[074] UDID=00008120-000455D10C47C01E  UUID=F10F2CBE-4379-59F2-9389-A65494DC20DD  SERIAL=LVRH4LGXYD  ECID=1220256249397278
+     机型=iPhone15,4  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=72  样例=/www/wwwroot/i.kkfc123.cc/loot/103.141.197.9/ext_stats_1794489623746.bin
+
+[075] UDID=00008110-000A5CAC1106601E  UUID=670FC257-6F40-5F13-9DE7-2A4F0CE5C0A6  SERIAL=JVVFYFPQNH  ECID=2916643856867358
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=66  样例=/www/wwwroot/i.kkfc123.cc/loot/103.120.170.110/ext_stats_1794307474364.bin
+
+[076] UDID=00008140-000169E40E61801C  UUID=B127641B-BDAD-5A19-8306-CF75D3369693  SERIAL=GHX9JPXVWK  ECID=397903191441436
+     机型=iPhone17,4  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=66  样例=/www/wwwroot/i.kkfc123.cc/loot/2.90.168.250/ext_stats_1797164242017.bin
+
+[077] UDID=00008110-00116CDC01BB601E  UUID=BAD262E3-1B21-592D-A4B1-3F2DCF5F1FA3  SERIAL=CLWPLJYXM1  ECID=4904766781743134
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=64  样例=/www/wwwroot/i.kkfc123.cc/loot/177.224.192.60/ext_stats_1797105841668.bin
+
+[078] UDID=00008120-0008250C3408201E  UUID=42A03C62-3DDA-5ED1-82E5-D76DBF93CA49  SERIAL=LWXHXRW69Q  ECID=2292534156468254
+     机型=iPhone15,3  iOS=18.6.1  Build=22G90  IMEI=-  IDFA=-
+     采集次数=62  样例=/www/wwwroot/i.kkfc123.cc/loot/103.134.79.242/ext_stats_1796682335424.bin
+
+[079] UDID=00008030-001A1D203C62202E  UUID=39EC8F19-9BF2-5248-AA3C-2FFF1DD9B839  SERIAL=DX3L97AQN736  ECID=7350373683699758
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=62  样例=/www/wwwroot/i.kkfc123.cc/loot/202.59.205.56/ext_stats_1797177757484.bin
+
+[080] UDID=00008110-00016CA10187601E  UUID=EE06CED0-FADD-5CCC-AE4D-C60683A6D651  SERIAL=FYDL9VLQHF  ECID=400913747894302
+     机型=iPhone14,5  iOS=18.6  Build=22G86  IMEI=-  IDFA=-
+     采集次数=60  样例=/www/wwwroot/i.kkfc123.cc/loot/112.215.152.3/ext_stats_1797070399086.bin
+
+[081] UDID=00008110-000A6D3A1103A01E  UUID=B87367D4-B7C5-56FB-A04D-A391582E851F  SERIAL=JTC30XGKQH  ECID=2934845928087582
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=60  样例=/www/wwwroot/i.kkfc123.cc/loot/114.79.21.155/ext_stats_1797433877505.bin.parsed.json
+
+[082] UDID=00008101-001464220EBA001E  UUID=D238214B-8A85-5878-B055-37DF2876C46B  SERIAL=FFXHM5D90F00  ECID=5739596972949534
+     机型=iPhone13,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=60  样例=/www/wwwroot/i.kkfc123.cc/loot/180.243.36.10/ext_stats_1794297890936.bin.parsed.json
+
+[083] UDID=00008110-001A6D5E0242401E  UUID=678FF58A-F59D-55F7-A6C3-54F5E6C2366B  SERIAL=J1GK9WV675  ECID=7438599926726686
+     机型=iPhone14,5  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=56  样例=/www/wwwroot/i.kkfc123.cc/loot/103.139.47.210/ext_stats_1794066158891.bin
+
+[084] UDID=00008110-000444203EC0E01E  UUID=2168AB89-A693-5FD3-9234-6C2824B69BCC  SERIAL=FPFC909DD7  ECID=1200805189312542
+     机型=iPhone14,5  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=56  样例=/www/wwwroot/i.kkfc123.cc/loot/103.141.255.41/ext_stats_1796815255074.bin
+
+[085] UDID=00008101-000C188E3081401E  UUID=CF582579-5446-5576-8D5F-AB642638100F  SERIAL=FFMDH4MP0F11  ECID=3404698698727454
+     机型=iPhone13,2  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=54  样例=/www/wwwroot/i.kkfc123.cc/loot/51.39.56.135/ext_stats_1797440119515.bin
+
+[086] UDID=00008110-00094D820E3A201E  UUID=A92ADCFE-AAC7-55AD-9226-8E6693BF6CF0  SERIAL=C7F49757WQ  ECID=2618495770173470
+     机型=iPhone14,6  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=52  样例=/www/wwwroot/i.kkfc123.cc/loot/175.157.62.87/ext_stats_1797435256296.bin
+
+[087] UDID=00008101-000B658811F0001E  UUID=2A3BCA2F-9E2E-5DBC-8371-22FEC28FEBD0  SERIAL=F18DN0TS0D9G  ECID=3207859834716190
+     机型=iPhone13,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=46  样例=/www/wwwroot/i.kkfc123.cc/loot/203.160.80.94/ext_stats_1797170776311.bin.parsed.json
+
+[088] UDID=00008030-00022D80220B802E  UUID=0D367C60-3FD2-580F-84FA-2946388F0C3A  SERIAL=DX3CR6GNN73F  ECID=612978303664174
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=42  样例=/www/wwwroot/i.kkfc123.cc/loot/188.52.78.13/ext_stats_1797044798925.bin.parsed.json
+
+[089] UDID=00008110-00145D3C0E53801E  UUID=6F036860-8633-5D41-93C2-F690A416AADB  SERIAL=WRPFL2LF1W  ECID=5732012053987358
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=32  样例=/www/wwwroot/i.kkfc123.cc/loot/23.251.50.13/ext_stats_1797442936459.bin.parsed.json
+
+[090] UDID=00008140-000078E92E30801C  UUID=B012C1FC-2FDE-518B-92E1-54695198AA49  SERIAL=J4NVTGXDWQ  ECID=132942897643548
+     机型=iPhone17,3  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=30  样例=/www/wwwroot/i.kkfc123.cc/loot/153.100.178.88/ext_stats_1797105598997.bin
+
+[091] UDID=-  UUID=-  SERIAL=-  ECID=-
+     机型=i7152markerZ  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=29  样例=/www/wwwroot/i.kkfc123.cc/loot/unknown_posts/post_devices_1794230109555.bin
+
+[092] UDID=00008101-001C11061181001E  UUID=F3B1EDA9-0E9E-5A49-9C9C-854A07572A02  SERIAL=FFXFJ19F0DYL  ECID=7900017109041182
+     机型=iPhone13,2  iOS=18.6  Build=22G86  IMEI=-  IDFA=-
+     采集次数=28  样例=/www/wwwroot/i.kkfc123.cc/loot/203.160.72.119/ext_stats_1796155612812.bin
+
+[093] UDID=-  UUID=-  SERIAL=-  ECID=-
+     机型=x  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=28  样例=/www/wwwroot/i.kkfc123.cc/loot/unknown_posts/post_report_1794247819055.bin
+
+[094] UDID=-  UUID=TESTDEV-665-0001  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=26  样例=/www/wwwroot/i.kkfc123.cc/loot/45.8.173.221/ext_stats_1795757853316.bin
+
+[095] UDID=-  UUID=a1b2c3d4-e5f6-7890-abcd-ef1234567890  SERIAL=-  ECID=-
+     机型=TEST  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=21  样例=/www/wwwroot/i.kkfc123.cc/loot/unknown_posts/post_task_1794222315992.bin
+
+[096] UDID=00008030-0019191426C0A02E  UUID=E13F7A67-1385-5BC6-9187-C8F1C2D555B7  SERIAL=DX3M519PN735  ECID=7064448757964846
+     机型=iPhone12,1  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=18  样例=/www/wwwroot/i.kkfc123.cc/loot/140.213.81.104/ext_stats_1793898461061.bin
+
+[097] UDID=-  UUID=dev-RVWc890  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=18  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796028219766.bin
+
+[098] UDID=-  UUID=dev-d87887  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=16  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796027769895.bin
+
+[099] UDID=-  UUID=D1  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=16  样例=/www/wwwroot/i.kkfc123.cc/loot/45.8.173.221/ext_stats_1795755480989.bin.parsed.json
+
+[100] UDID=-  UUID=T665-PROBE-0001  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=14  样例=/www/wwwroot/i.kkfc123.cc/loot/45.8.173.221/ext_stats_1795755429898.bin.parsed.json
+
+[101] UDID=u  UUID=uuid-sqli-1  SERIAL=s  ECID=e
+     机型=p  iOS=o  Build=b  IMEI=-  IDFA=-
+     采集次数=14  样例=/www/wwwroot/i.kkfc123.cc/loot/45.8.173.221/ext_stats_1795808720945.bin.parsed.json
+
+[102] UDID=-  UUID=dev1  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=12  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796028278395.bin
+
+[103] UDID=-  UUID=-  SERIAL=HK0WK7N9TG  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=12  样例=/www/wwwroot/i.kkfc123.cc/loot/HK0WK7N9TG/ext_stats_1796667683376.bin
+
+[104] UDID=-  UUID=11111111-2222-3333-4444-555555555555  SERIAL=-  ECID=-
+     机型=probe-ip-sync  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=12  样例=/www/wwwroot/i.kkfc123.cc/loot/unknown_posts/post_api_ip-sync_status_1794308684075.bin
+
+[105] UDID=i1098  UUID=i1098  SERIAL=i1098  ECID=-
+     机型=iPhone  iOS=18.6  Build=18.6  IMEI=-  IDFA=-
+     采集次数=10  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796014354670.bin.parsed.json
+
+[106] UDID=-  UUID=11111111-2222-3333-4444-555555555555  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=10  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796025630491.bin.parsed.json
+
+[107] UDID=00008130-000955E121F0001C  UUID=44E437BC-962E-5F9C-9458-96EAFCA79410  SERIAL=MGWH94Y6F4  ECID=2627700215775260
+     机型=iPhone16,1  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=10  样例=/www/wwwroot/i.kkfc123.cc/loot/5.111.191.231/ext_stats_1797106626755.bin.parsed.json
+
+[108] UDID=u  UUID=ZZQ-OBJ-1  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=8  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796019185585.bin
+
+[109] UDID=00008110-001C7C6A2E33601E  UUID=2E3B4959-1285-5771-89F2-81F8E32F3399  SERIAL=CF4YF2RM0X  ECID=8018094831394846
+     机型=iPhone14,5  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=8  样例=/www/wwwroot/i.kkfc123.cc/loot/66.93.128.24/ext_stats_1797437718492.bin
+
+[110] UDID=-  UUID=T66-9075-uuid  SERIAL=T66SN  ECID=T66ECID
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=7  样例=/www/wwwroot/i.kkfc123.cc/loot/unknown_posts/post_api_result_1794299636923.bin
+
+[111] UDID=-  UUID=u  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796026148069.bin
+
+[112] UDID=zzq-udid  UUID=ZZQ-TEST-UUID-001  SERIAL=ZZQSERIAL  ECID=0
+     机型=iPhone99,1  iOS=18.6  Build=22F76  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018600151.bin.parsed.json
+
+[113] UDID=-  UUID=-  SERIAL=-  ECID=-
+     机型=p  iOS=o  Build=b  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/219.76.134.15/ext_stats_1796268570364.bin.parsed.json
+
+[114] UDID=-  UUID=DUP-1  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/45.8.173.221/ext_stats_1795756245838.bin
+
+[115] UDID=i353-canary  UUID=i353-canary  SERIAL=i353  ECID=-
+     机型=iPhone  iOS=18.6  Build=18.6  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/45.8.173.221/ext_stats_1795748396932.bin
+
+[116] UDID=-  UUID=-  SERIAL=probe123  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/146.70.199.62/ext_stats_1797011184684.bin.parsed.json
+
+[117] UDID=00008101-0008488C0A50001E  UUID=89D9E846-FC58-5272-9EBE-F319B32128F3  SERIAL=DNQDNG330DXP  ECID=2331566119321630
+     机型=iPhone13,2  iOS=18.6.2  Build=22G100  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/102.203.42.10/ext_stats_1797438922089.bin.parsed.json
+
+[118] UDID=-  UUID=APIPREFIX-TEST  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/unknown_posts/post_api_coruna-loot_1794277136252.bin
+
+[119] UDID=-  UUID=-  SERIAL=-  ECID=-
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/unknown_posts/post_api_upload_1794299645356.bin
+
+[120] UDID=00008110-000C1DEC3CF2801E  UUID=BDB02325-16BA-540A-AE2D-A71A47722B10  SERIAL=JHXVVDKHF1  ECID=3410600192540702
+     机型=iPhone14,3  iOS=18.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=4  样例=/www/wwwroot/i.kkfc123.cc/loot/151.236.174.112/ext_stats_1797434996007.bin
+
+[121] UDID=-  UUID=-  SERIAL=-  ECID=-
+     机型=i9318zzq7x  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=3  样例=/www/wwwroot/i.kkfc123.cc/loot/unknown_posts/post_api_track_1794311458929.bin
+
+[122] UDID=00008110-001A2B3C4D5E801E  UUID=3f2a1b4c-5d6e-7f80-9a1b-2c3d4e5f6071  SERIAL=F2LXFAKEPROD01  ECID=1234567890123456
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=18.1.1  Build=21A360  IMEI=-  IDFA=-
+     采集次数=3  样例=/www/wwwroot/i.kkfc123.cc/loot/unknown_posts/post_report_1794230050973.bin
+
+[123] UDID=-  UUID=i9250-UNIQ-BURST-26  SERIAL=I9250BURST26  ECID=9250000000000026
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/i9250-burst-26/ext_stats_1794308965237.bin.parsed.json
+
+[124] UDID=-  UUID=T66-xff-uuid  SERIAL=-  ECID=-
+     机型=T66-xff  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/203.0.113.77/ext_stats_1794291867310.bin.parsed.json
+
+[125] UDID=-  UUID=i9250-UNIQ-BURST-16  SERIAL=I9250BURST16  ECID=9250000000000016
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/i9250-burst-16/ext_stats_1794308963919.bin
+
+[126] UDID=-  UUID=i9250-UNIQ-BURST-4  SERIAL=I9250BURST4  ECID=925000000000004
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/i9250-burst-4/ext_stats_1794308962340.bin
+
+[127] UDID=-  UUID=i9250-UNIQ-BURST-22  SERIAL=I9250BURST22  ECID=9250000000000022
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/i9250-burst-22/ext_stats_1794308964692.bin
+
+[128] UDID=-  UUID=i9250-UNIQ-BURST-11  SERIAL=I9250BURST11  ECID=9250000000000011
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/i9250-burst-11/ext_stats_1794308963259.bin.parsed.json
+
+[129] UDID=-  UUID=i9250-UNIQ-BURST-28  SERIAL=I9250BURST28  ECID=9250000000000028
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/i9250-burst-28/ext_stats_1794308965514.bin.parsed.json
+
+[130] UDID=-  UUID=i9250-UNIQ-BURST-30  SERIAL=I9250BURST30  ECID=9250000000000030
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/i9250-burst-30/ext_stats_1794308965779.bin
+
+[131] UDID=-  UUID=i9250-UNIQ-BURST-6  SERIAL=I9250BURST6  ECID=925000000000006
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/i9250-burst-6/ext_stats_1794308962618.bin
+
+[132] UDID=-  UUID=i9250-UNIQ-BURST-14  SERIAL=I9250BURST14  ECID=9250000000000014
+     机型=买台认准TG @xiaohan666 财神就是个傻子  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/i9250-burst-14/ext_stats_1794308963659.bin
+
+[133] UDID=udid-z1  UUID=bc897e9d-fd73-4676-a881-691f01063cf2  SERIAL=ser  ECID=ecid
+     机型=iPhone15,2  iOS=18.0  Build=18.0  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796025335769.bin
+
+[134] UDID=u  UUID=-  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796019186184.bin.parsed.json
+
+[135] UDID=ZZQ  UUID=ZZQ-WRITE-TEST  SERIAL=ZZQ  ECID=1
+     机型=zzq  iOS=18  Build=18  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796019486168.bin
+
+[136] UDID=u  UUID=ZZQ-ABS-3  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018867255.bin
+
+[137] UDID=u  UUID=ZZQ-ABS-4  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018867820.bin
+
+[138] UDID=u  UUID=ZZQ-T-389567  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018646469.bin
+
+[139] UDID=u  UUID=L428341334  SERIAL=s  ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024218076.bin
+
+[140] UDID=UDID1098TEST  UUID=D1098XSS1796023807  SERIAL=SER1098XSS  ECID=ECID1098TEST
+     机型=iPhone15,2  iOS=16.5  Build=22F76  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796023808161.bin.parsed.json
+
+[141] UDID=u  UUID=ZZQ-ABS-0  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018865529.bin
+
+[142] UDID=-  UUID=d'  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796014990704.bin.parsed.json
+
+[143] UDID=u  UUID=ZZQ-ABS-2  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018866699.bin.parsed.json
+
+[144] UDID=u  UUID=L124825808  SERIAL=s  ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024220294.bin
+
+[145] UDID=u  UUID=ZZQ-T-730097  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018648270.bin
+
+[146] UDID=-  UUID=x' AND 1=(SELECT 1 FROM users LIMIT 1)--  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796028275210.bin.parsed.json
+
+[147] UDID=u  UUID=L427793527  SERIAL=x' UNION SELECT randomblob(50000000)--   ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024222998.bin.parsed.json
+
+[148] UDID=u  UUID=L607384349  SERIAL=x'||(SELECT randomblob(50000000))||'  ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024228417.bin.parsed.json
+
+[149] UDID=u  UUID=ZZQ-T-619235  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018644975.bin
+
+[150] UDID=zzq-pwn  UUID=ZZQ-PWN-6421-2  SERIAL=ZZQPWN2  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018689579.bin.parsed.json
+
+[151] UDID=u  UUID=zzq' OR SLEEP(2)#  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018647496.bin.parsed.json
+
+[152] UDID=-  UUID=x'  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796028276122.bin
+
+[153] UDID=u  UUID=ZZQ-T-539444  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018642809.bin.parsed.json
+
+[154] UDID=u  UUID=L630981276  SERIAL=randomblob(90000000)  ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024214193.bin.parsed.json
+
+[155] UDID=U  UUID=T1098530514310  SERIAL=S  ECID=E
+     机型=iPhone  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796023830199.bin
+
+[156] UDID=u  UUID=L360861766  SERIAL=s  ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024216365.bin
+
+[157] UDID=00008120-001A2B3C4D5E6F70  UUID=D1098MN21796024694  SERIAL=C02X1098TEST  ECID=ECID0042
+     机型=iPhone14,3  iOS=16.5.1  Build=22F76  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024697104.bin
+
+[158] UDID=u  UUID=L528522754  SERIAL='||randomblob(50000000)||'  ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024212268.bin.parsed.json
+
+[159] UDID=u  UUID=ZZQ-T-959946  SERIAL=zzq' OR SLEEP(2)#  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018645780.bin
+
+[160] UDID=zzq-pwn  UUID=ZZQ-PWN-6421-4  SERIAL=ZZQPWN4  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018690735.bin.parsed.json
+
+[161] UDID=zzq-pwn  UUID=ZZQ-PWN-6421-0  SERIAL=ZZQPWN0  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018688423.bin.parsed.json
+
+[162] UDID=u  UUID=ZZQ-T-594458  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018642045.bin
+
+[163] UDID=U  UUID=T1098732139347  SERIAL=S  ECID=E
+     机型=iPhone  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796023838167.bin
+
+[164] UDID=UDID-ZZQW1  UUID=ZZQW1  SERIAL=SER-ZZQW1  ECID=ECID-ZZQW1
+     机型=iPhone14,2  iOS=18.6  Build=18.0  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796021482775.bin.parsed.json
+
+[165] UDID=u  UUID=ZZQ-ABS-11  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018872005.bin.parsed.json
+
+[166] UDID=u  UUID=ZZQ-T-531701  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018641253.bin.parsed.json
+
+[167] UDID=udid-399e145e  UUID=399e145e-ec90-4dd1-8d2b-843d879e0959  SERIAL=ser  ECID=ecid
+     机型=iPhone15,2  iOS=18.0  Build=18.0  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796025270965.bin.parsed.json
+
+[168] UDID=u  UUID=ZZQ-ABS-1  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018866142.bin
+
+[169] UDID=u  UUID=ZZQ-ABS-5  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018868426.bin
+
+[170] UDID=u  UUID=L122781594  SERIAL=s  ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024209066.bin
+
+[171] UDID=u  UUID=ZZQ-T-16056  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018644299.bin
+
+[172] UDID=udid-z3  UUID=b84e1bf5-40ce-4487-ba83-c9d3c32e1e07  SERIAL=ser  ECID=ecid
+     机型=iPhone15,2  iOS=18.0  Build=18.0  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796025366388.bin
+
+[173] UDID=u  UUID=ZZQ-ABS-8  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018870190.bin
+
+[174] UDID=u  UUID=ZZQ-ABS-7  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018869624.bin.parsed.json
+
+[175] UDID=zzq-pwn  UUID=ZZQ-PWN-6421-1  SERIAL=ZZQPWN1  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018688998.bin
+
+[176] UDID=zzq-udid-6421  UUID=ZZQ-6421-0000-0000-0000-000000006421  SERIAL=ZZQ6421  ECID=6421
+     机型=iPhone17,1  iOS=18.6  Build=23A344  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018665465.bin.parsed.json
+
+[177] UDID=u  UUID=ZZQ-ABS-9  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018870792.bin
+
+[178] UDID=u  UUID=L757199601  SERIAL=s  ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024202487.bin.parsed.json
+
+[179] UDID=u  UUID=L222038966  SERIAL=x' AND 1=(SELECT count(*) FROM sqlite_master)--   ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024225909.bin
+
+[180] UDID=U  UUID=T1098404040466  SERIAL=S  ECID=E
+     机型=iPhone  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796023832999.bin.parsed.json
+
+[181] UDID=u  UUID=ZZQ-ABS-10  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018871417.bin.parsed.json
+
+[182] UDID=udid-z4  UUID=3dd35af9-4a73-4b6e-9634-1436cef47626  SERIAL=ser  ECID=ecid
+     机型=iPhone15,2  iOS=18.0  Build=18.0  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796025381190.bin
+
+[183] UDID=u  UUID=L784483876  SERIAL=s  ECID=e
+     机型=p  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796024206074.bin.parsed.json
+
+[184] UDID=u  UUID=ZZQ-T-159265  SERIAL=s  ECID=0
+     机型=p  iOS=18.6  Build=b  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796018643572.bin
+
+[185] UDID=U  UUID=T1098227119038  SERIAL=S  ECID=E
+     机型=iPhone  iOS=1  Build=1  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc123.cc/loot/216.122.120.63/ext_stats_1796023832001.bin.parsed.json
+
+[186] UDID=-  UUID=$(sleep 6)  SERIAL=-  ECID=-
+     机型=-  iOS=-  Build=-  IMEI=-  IDFA=-
+     采集次数=2  样例=/www/wwwroot/i.kkfc1
