@@ -1,0 +1,38 @@
+name: build walib.dylib
+
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+
+      - name: Show SDK
+        run: xcrun --sdk iphoneos --show-sdk-path
+
+      - name: Compile dylib
+        run: |
+          SDK=$(xcrun --sdk iphoneos --show-sdk-path)
+          clang -target arm64-apple-ios \
+            -isysroot "$SDK" \
+            -miphoneos-version-min=15.0 \
+            -shared -fPIC -O2 -fvisibility=hidden \
+            -Wl,-undefined,dynamic_lookup \
+            wa_harvest.c -o walib.dylib
+
+      - name: Verify
+        run: |
+          file walib.dylib
+          otool -L walib.dylib 2>/dev/null || true
+          nm -gU walib.dylib 2>/dev/null | grep -E 'entry_main|wa_auto' || true
+          shasum -a 256 walib.dylib
+          stat -f '%z bytes' walib.dylib
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: walib-dylib
+          path: walib.dylib
